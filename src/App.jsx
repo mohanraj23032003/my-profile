@@ -17,6 +17,7 @@ import educationImg from "./assets/education.jpg";
 import experienceImg from "./assets/experience.jpg";
 import qrImg from "./assets/qr.png";
 import imsImg from "./assets/tesdb.png";
+import logo from "./assets/logo.png"
 
 import {
   SiReact,
@@ -69,7 +70,11 @@ function Navbar({ dark, setDark }) {
   return (
     <div className={`sticky top-0 z-50 flex justify-between items-center px-6 py-4 backdrop-blur-md transition
       ${scroll ? "bg-gray-900 shadow-lg" : "bg-transparent"}`}>
-      <h1 className="text-blue-400 font-bold text-xl">My Profile</h1>
+        <img
+          src={logo}   // 👉 you can change to logo.png later
+          alt="logo"
+          className="w-10 h-10 rounded-full border border-blue-500"
+        />
 
       <div className="flex gap-6 items-center text-sm text-gray-300">
         <a href="#about">About Me</a>
@@ -159,8 +164,8 @@ function Hero() {
           />
 
           <div className="mt-4 text-sm text-gray-400 space-y-1">
-            <p>📞 9344983750</p>
-            <p>📧 mohanraja23032003@gmail.com</p>
+            <p>📞 ********50</p>
+            <p>📧 **********@gmail.com</p>
             <p>📍 Chennai, India</p>
           </div>
 
@@ -522,27 +527,45 @@ function Footer() {
         {/* RIGHT - SOCIAL LINKS */}
         <div className="flex gap-4 text-lg">
 
-          <a href="https://www.instagram.com/gang___star__mohan/?hl=en" target="_blank" className="hover:text-pink-500">
+          {/* <a href="https://www.instagram.com/gang___star__mohan/?hl=en" target="_blank" className="hover:text-pink-500">
+            <FaInstagram />
+          </a> */}
+          <a href="#" className="hover:text-pink-500">
             <FaInstagram />
           </a>
 
-          <a href="https://www.facebook.com/mohanmani.mohanmani.5243" target="_blank" className="hover:text-blue-500">
+          {/* <a href="https://www.facebook.com/mohanmani.mohanmani.5243" target="_blank" className="hover:text-blue-500">
+            <FaFacebook />
+          </a> */}
+          <a href="#" className="hover:text-blue-500">
             <FaFacebook />
           </a>
 
-          <a href="https://github.com/mohanraj23032003" target="_blank" className="hover:text-white">
+          {/* <a href="https://github.com/mohanraj23032003" target="_blank" className="hover:text-white">
+            <FaGithub />
+          </a> */}
+          <a href="#" className="hover:text-white">
             <FaGithub />
           </a>
-
+{/* 
           <a href="https://www.linkedin.com/in/mohanraj-a-54b45b268/" target="_blank" className="hover:text-blue-400">
             <FaLinkedin />
+          </a> */}
+          <a href="#" className="hover:text-blue-400">
+            <FaLinkedin />
           </a>
-
+{/* 
           <a href="https://wa.me/9344983750" target="_blank" className="hover:text-green-400">
             <FaWhatsapp />
+          </a> */}
+          <a href="#" className="hover:text-green-400">
+            <FaWhatsapp />
           </a>
-
+{/* 
           <a href="mailto:mohanraja23032003@gmail.com" className="hover:text-red-400">
+            <FaGoogle />
+          </a> */}
+          <a href="#" className="hover:text-red-400">
             <FaGoogle />
           </a>
 
